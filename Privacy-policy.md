@@ -1,8 +1,8 @@
 1. Introduction
 
-Welcome to BOILERPLATE® Inc.
+Welcome to RCLONE_NRK® Inc.
 
-BOILERPLATE® Inc. (“us”, “we”, or “our”) operates https://www.boilerplate.co, https://app.boilerplate.co, any other related Boilerplate.co site, and Boilerplate® mobile application (hereinafter referred to as “Service”).
+RCLONE_NRK® Inc. (“us”, “we”, or “our”) operates https://www.boilerplate.co, https://app.boilerplate.co, any other related Boilerplate.co site, and Boilerplate® mobile application (hereinafter referred to as “Service”).
 
 Our Privacy Policy governs your visit to https://www.boilerplate.co/ and Boilerplate® mobile application, and explains how we collect, safeguard and disclose information that results from your use of our Service.
 
@@ -11,7 +11,7 @@ We use your data to provide and improve Service. By using Service, you agree to 
 Our Terms and Conditions (“Terms”) govern all use of our Service and together with the Privacy Policy constitutes your agreement with us (“Agreement”).
 2. Definitions
 
-SERVICE means the https://www.boilerplate.co/ website, all related development and application sites, and Boilerplate® mobile application operated by BOILERPLATE® Inc.
+SERVICE means the https://www.boilerplate.co/ website, all related development and application sites, and Boilerplate® mobile application operated by RCLONE_NRK® Inc.
 
 PERSONAL DATA means data about a living individual who can be identified from those data (or from those and other information either in our possession or likely to come into our possession).
 
@@ -79,7 +79,7 @@ Other Data
 While using our Service, we may also collect the following information: sex, age, date of birth, place of birth, passport details, citizenship, registration at place of residence and actual address, telephone number (work, mobile), details of documents on education, qualification, professional training, employment agreements, non-disclosure agreements, information on bonuses and compensation, information on marital status, family members, social security (or other taxpayer identification) number, office location and other data.
 5. Use of Data
 
-BOILERPLATE® Inc. uses the collected data for various purposes:
+RCLONE_NRK® Inc. uses the collected data for various purposes:
 
 (a) to provide and maintain our Service;
 
@@ -119,7 +119,7 @@ If you are located outside United States and choose to provide information to us
 
 Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.
 
-BOILERPLATE® Inc. will take all the steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of your data and other personal information
+RCLONE_NRK® Inc. will take all the steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of your data and other personal information
 8. Disclosure of Data
 
 We may disclose personal information that we collect, or you provide:
@@ -268,7 +268,7 @@ Travis CI is a distributed continuous integration service to build and test proj
 For more information on what data Travis CI collects for what purpose and how the protection of the data is ensured, please visit Travis CI Privacy Policy page: https://docs.travis-ci.com/legal/privacy-policy
 16. Behavioral Remarketing
 
-BOILERPLATE® Inc. uses remarketing services to advertise on third party websites to you after you visited our Service. We and our third-party vendors use cookies to inform, optimize and serve ads based on your past visits to our Service.
+RCLONE_NRK® Inc. uses remarketing services to advertise on third party websites to you after you visited our Service. We and our third-party vendors use cookies to inform, optimize and serve ads based on your past visits to our Service.
 Google Ads (AdWords)
 
 Google Ads (AdWords) remarketing service is provided by Google Inc.
